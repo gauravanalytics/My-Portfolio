@@ -26,6 +26,4 @@ Coming Soon...
 
 ## Contact
 
-Email: your-email@example.com
-
-LinkedIn: Add your LinkedIn profile
+Email: mhaskegaurav37@gmail.com
