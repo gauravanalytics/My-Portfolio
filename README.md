@@ -2,7 +2,7 @@
 
 ## Data Analyst | BCA Student
 
-I am a Data Analyst with 1 year of experience and currently pursuing BCA (3rd Semester).
+I am a Data Analyst with 1 year of experience and currently pursuing BCA (4th Semester).
 
 ## Skills
 
