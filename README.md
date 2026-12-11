@@ -23,6 +23,7 @@ Coming Soon...
 - SQL E-Commerce Analysis
 - Blinkit Dashboard
 - Netflix Dashboard
+- Smart Home - AI
 
 ## Contact
 
